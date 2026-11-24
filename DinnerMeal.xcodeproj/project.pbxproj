@@ -1,0 +1,624 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		F44E355330B5272700E74F50 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = F44E355230B5272700E74F50 /* AppDelegate.swift */; };
+		F44E355530B5272700E74F50 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = F44E355430B5272700E74F50 /* SceneDelegate.swift */; };
+		F44E355730B5272700E74F50 /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = F44E355630B5272700E74F50 /* ViewController.swift */; };
+		F44E355A30B5272700E74F50 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = F44E355830B5272700E74F50 /* Main.storyboard */; };
+		F44E355D30B5272700E74F50 /* DinnerMeal.xcdatamodeld in Sources */ = {isa = PBXBuildFile; fileRef = F44E355B30B5272700E74F50 /* DinnerMeal.xcdatamodeld */; };
+		F44E355F30B5272A00E74F50 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = F44E355E30B5272A00E74F50 /* Assets.xcassets */; };
+		F44E356230B5272A00E74F50 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = F44E356030B5272A00E74F50 /* LaunchScreen.storyboard */; };
+		F44E356D30B5272B00E74F50 /* DinnerMealTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F44E356C30B5272B00E74F50 /* DinnerMealTests.swift */; };
+		F44E357730B5272C00E74F50 /* DinnerMealUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F44E357630B5272C00E74F50 /* DinnerMealUITests.swift */; };
+		F44E357930B5272C00E74F50 /* DinnerMealUITestsLaunchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F44E357830B5272C00E74F50 /* DinnerMealUITestsLaunchTests.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		F44E356930B5272B00E74F50 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = F44E354730B5272700E74F50 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = F44E354E30B5272700E74F50;
+			remoteInfo = DinnerMeal;
+		};
+		F44E357330B5272C00E74F50 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = F44E354730B5272700E74F50 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = F44E354E30B5272700E74F50;
+			remoteInfo = DinnerMeal;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		F44E354F30B5272700E74F50 /* DinnerMeal.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = DinnerMeal.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		F44E355230B5272700E74F50 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		F44E355430B5272700E74F50 /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
+		F44E355630B5272700E74F50 /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
+		F44E355930B5272700E74F50 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		F44E355C30B5272700E74F50 /* DinnerMeal.xcdatamodel */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcdatamodel; path = DinnerMeal.xcdatamodel; sourceTree = "<group>"; };
+		F44E355E30B5272A00E74F50 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		F44E356130B5272A00E74F50 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		F44E356330B5272A00E74F50 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		F44E356830B5272B00E74F50 /* DinnerMealTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = DinnerMealTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		F44E356C30B5272B00E74F50 /* DinnerMealTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DinnerMealTests.swift; sourceTree = "<group>"; };
+		F44E357230B5272C00E74F50 /* DinnerMealUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = DinnerMealUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		F44E357630B5272C00E74F50 /* DinnerMealUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DinnerMealUITests.swift; sourceTree = "<group>"; };
+		F44E357830B5272C00E74F50 /* DinnerMealUITestsLaunchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DinnerMealUITestsLaunchTests.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		F44E354C30B5272700E74F50 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F44E356530B5272B00E74F50 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F44E356F30B5272C00E74F50 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		F44E354630B5272700E74F50 = {
+			isa = PBXGroup;
+			children = (
+				F44E355130B5272700E74F50 /* DinnerMeal */,
+				F44E356B30B5272B00E74F50 /* DinnerMealTests */,
+				F44E357530B5272C00E74F50 /* DinnerMealUITests */,
+				F44E355030B5272700E74F50 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		F44E355030B5272700E74F50 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				F44E354F30B5272700E74F50 /* DinnerMeal.app */,
+				F44E356830B5272B00E74F50 /* DinnerMealTests.xctest */,
+				F44E357230B5272C00E74F50 /* DinnerMealUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		F44E355130B5272700E74F50 /* DinnerMeal */ = {
+			isa = PBXGroup;
+			children = (
+				F44E355230B5272700E74F50 /* AppDelegate.swift */,
+				F44E355430B5272700E74F50 /* SceneDelegate.swift */,
+				F44E355630B5272700E74F50 /* ViewController.swift */,
+				F44E355830B5272700E74F50 /* Main.storyboard */,
+				F44E355E30B5272A00E74F50 /* Assets.xcassets */,
+				F44E356030B5272A00E74F50 /* LaunchScreen.storyboard */,
+				F44E356330B5272A00E74F50 /* Info.plist */,
+				F44E355B30B5272700E74F50 /* DinnerMeal.xcdatamodeld */,
+			);
+			path = DinnerMeal;
+			sourceTree = "<group>";
+		};
+		F44E356B30B5272B00E74F50 /* DinnerMealTests */ = {
+			isa = PBXGroup;
+			children = (
+				F44E356C30B5272B00E74F50 /* DinnerMealTests.swift */,
+			);
+			path = DinnerMealTests;
+			sourceTree = "<group>";
+		};
+		F44E357530B5272C00E74F50 /* DinnerMealUITests */ = {
+			isa = PBXGroup;
+			children = (
+				F44E357630B5272C00E74F50 /* DinnerMealUITests.swift */,
+				F44E357830B5272C00E74F50 /* DinnerMealUITestsLaunchTests.swift */,
+			);
+			path = DinnerMealUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		F44E354E30B5272700E74F50 /* DinnerMeal */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F44E357C30B5272C00E74F50 /* Build configuration list for PBXNativeTarget "DinnerMeal" */;
+			buildPhases = (
+				F44E354B30B5272700E74F50 /* Sources */,
+				F44E354C30B5272700E74F50 /* Frameworks */,
+				F44E354D30B5272700E74F50 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = DinnerMeal;
+			productName = DinnerMeal;
+			productReference = F44E354F30B5272700E74F50 /* DinnerMeal.app */;
+			productType = "com.apple.product-type.application";
+		};
+		F44E356730B5272B00E74F50 /* DinnerMealTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F44E357F30B5272C00E74F50 /* Build configuration list for PBXNativeTarget "DinnerMealTests" */;
+			buildPhases = (
+				F44E356430B5272B00E74F50 /* Sources */,
+				F44E356530B5272B00E74F50 /* Frameworks */,
+				F44E356630B5272B00E74F50 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				F44E356A30B5272B00E74F50 /* PBXTargetDependency */,
+			);
+			name = DinnerMealTests;
+			productName = DinnerMealTests;
+			productReference = F44E356830B5272B00E74F50 /* DinnerMealTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		F44E357130B5272C00E74F50 /* DinnerMealUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F44E358230B5272C00E74F50 /* Build configuration list for PBXNativeTarget "DinnerMealUITests" */;
+			buildPhases = (
+				F44E356E30B5272C00E74F50 /* Sources */,
+				F44E356F30B5272C00E74F50 /* Frameworks */,
+				F44E357030B5272C00E74F50 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				F44E357430B5272C00E74F50 /* PBXTargetDependency */,
+			);
+			name = DinnerMealUITests;
+			productName = DinnerMealUITests;
+			productReference = F44E357230B5272C00E74F50 /* DinnerMealUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		F44E354730B5272700E74F50 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1420;
+				LastUpgradeCheck = 1420;
+				TargetAttributes = {
+					F44E354E30B5272700E74F50 = {
+						CreatedOnToolsVersion = 14.2;
+					};
+					F44E356730B5272B00E74F50 = {
+						CreatedOnToolsVersion = 14.2;
+						TestTargetID = F44E354E30B5272700E74F50;
+					};
+					F44E357130B5272C00E74F50 = {
+						CreatedOnToolsVersion = 14.2;
+						TestTargetID = F44E354E30B5272700E74F50;
+					};
+				};
+			};
+			buildConfigurationList = F44E354A30B5272700E74F50 /* Build configuration list for PBXProject "DinnerMeal" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = F44E354630B5272700E74F50;
+			productRefGroup = F44E355030B5272700E74F50 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				F44E354E30B5272700E74F50 /* DinnerMeal */,
+				F44E356730B5272B00E74F50 /* DinnerMealTests */,
+				F44E357130B5272C00E74F50 /* DinnerMealUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		F44E354D30B5272700E74F50 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F44E356230B5272A00E74F50 /* LaunchScreen.storyboard in Resources */,
+				F44E355F30B5272A00E74F50 /* Assets.xcassets in Resources */,
+				F44E355A30B5272700E74F50 /* Main.storyboard in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F44E356630B5272B00E74F50 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F44E357030B5272C00E74F50 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		F44E354B30B5272700E74F50 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F44E355730B5272700E74F50 /* ViewController.swift in Sources */,
+				F44E355330B5272700E74F50 /* AppDelegate.swift in Sources */,
+				F44E355D30B5272700E74F50 /* DinnerMeal.xcdatamodeld in Sources */,
+				F44E355530B5272700E74F50 /* SceneDelegate.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F44E356430B5272B00E74F50 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F44E356D30B5272B00E74F50 /* DinnerMealTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F44E356E30B5272C00E74F50 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F44E357730B5272C00E74F50 /* DinnerMealUITests.swift in Sources */,
+				F44E357930B5272C00E74F50 /* DinnerMealUITestsLaunchTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		F44E356A30B5272B00E74F50 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = F44E354E30B5272700E74F50 /* DinnerMeal */;
+			targetProxy = F44E356930B5272B00E74F50 /* PBXContainerItemProxy */;
+		};
+		F44E357430B5272C00E74F50 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = F44E354E30B5272700E74F50 /* DinnerMeal */;
+			targetProxy = F44E357330B5272C00E74F50 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin PBXVariantGroup section */
+		F44E355830B5272700E74F50 /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				F44E355930B5272700E74F50 /* Base */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+		F44E356030B5272A00E74F50 /* LaunchScreen.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				F44E356130B5272A00E74F50 /* Base */,
+			);
+			name = LaunchScreen.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		F44E357A30B5272C00E74F50 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.2;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		F44E357B30B5272C00E74F50 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.2;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		F44E357D30B5272C00E74F50 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 3K677TQ5Z9;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = DinnerMeal/Info.plist;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = Marwan.DinnerMeal;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		F44E357E30B5272C00E74F50 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 3K677TQ5Z9;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = DinnerMeal/Info.plist;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = Marwan.DinnerMeal;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		F44E358030B5272C00E74F50 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 3K677TQ5Z9;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = Marwan.DinnerMealTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/DinnerMeal.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/DinnerMeal";
+			};
+			name = Debug;
+		};
+		F44E358130B5272C00E74F50 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 3K677TQ5Z9;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = Marwan.DinnerMealTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/DinnerMeal.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/DinnerMeal";
+			};
+			name = Release;
+		};
+		F44E358330B5272C00E74F50 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 3K677TQ5Z9;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = Marwan.DinnerMealUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = DinnerMeal;
+			};
+			name = Debug;
+		};
+		F44E358430B5272C00E74F50 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 3K677TQ5Z9;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = Marwan.DinnerMealUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = DinnerMeal;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		F44E354A30B5272700E74F50 /* Build configuration list for PBXProject "DinnerMeal" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F44E357A30B5272C00E74F50 /* Debug */,
+				F44E357B30B5272C00E74F50 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F44E357C30B5272C00E74F50 /* Build configuration list for PBXNativeTarget "DinnerMeal" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F44E357D30B5272C00E74F50 /* Debug */,
+				F44E357E30B5272C00E74F50 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F44E357F30B5272C00E74F50 /* Build configuration list for PBXNativeTarget "DinnerMealTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F44E358030B5272C00E74F50 /* Debug */,
+				F44E358130B5272C00E74F50 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F44E358230B5272C00E74F50 /* Build configuration list for PBXNativeTarget "DinnerMealUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F44E358330B5272C00E74F50 /* Debug */,
+				F44E358430B5272C00E74F50 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCVersionGroup section */
+		F44E355B30B5272700E74F50 /* DinnerMeal.xcdatamodeld */ = {
+			isa = XCVersionGroup;
+			children = (
+				F44E355C30B5272700E74F50 /* DinnerMeal.xcdatamodel */,
+			);
+			currentVersion = F44E355C30B5272700E74F50 /* DinnerMeal.xcdatamodel */;
+			path = DinnerMeal.xcdatamodeld;
+			sourceTree = "<group>";
+			versionGroupType = wrapper.xcdatamodel;
+		};
+/* End XCVersionGroup section */
+	};
+	rootObject = F44E354730B5272700E74F50 /* Project object */;
+}
