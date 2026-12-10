@@ -7,9 +7,11 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		F43D330930C4363600D6D195 /* FavoriteFood.swift in Sources */ = {isa = PBXBuildFile; fileRef = F43D330830C4363600D6D195 /* FavoriteFood.swift */; };
+		F43D331730C43F9700D6D195 /* FoodSelectedVC.swift in Sources */ = {isa = PBXBuildFile; fileRef = F43D331630C43F9700D6D195 /* FoodSelectedVC.swift */; };
 		F44E355330B5272700E74F50 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = F44E355230B5272700E74F50 /* AppDelegate.swift */; };
 		F44E355530B5272700E74F50 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = F44E355430B5272700E74F50 /* SceneDelegate.swift */; };
-		F44E355730B5272700E74F50 /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = F44E355630B5272700E74F50 /* ViewController.swift */; };
+		F44E355730B5272700E74F50 /* Home.swift in Sources */ = {isa = PBXBuildFile; fileRef = F44E355630B5272700E74F50 /* Home.swift */; };
 		F44E355A30B5272700E74F50 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = F44E355830B5272700E74F50 /* Main.storyboard */; };
 		F44E355D30B5272700E74F50 /* DinnerMeal.xcdatamodeld in Sources */ = {isa = PBXBuildFile; fileRef = F44E355B30B5272700E74F50 /* DinnerMeal.xcdatamodeld */; };
 		F44E355F30B5272A00E74F50 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = F44E355E30B5272A00E74F50 /* Assets.xcassets */; };
@@ -17,6 +19,19 @@
 		F44E356D30B5272B00E74F50 /* DinnerMealTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F44E356C30B5272B00E74F50 /* DinnerMealTests.swift */; };
 		F44E357730B5272C00E74F50 /* DinnerMealUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F44E357630B5272C00E74F50 /* DinnerMealUITests.swift */; };
 		F44E357930B5272C00E74F50 /* DinnerMealUITestsLaunchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F44E357830B5272C00E74F50 /* DinnerMealUITestsLaunchTests.swift */; };
+		F44E358930B5276500E74F50 /* ApiData.swift in Sources */ = {isa = PBXBuildFile; fileRef = F44E358830B5276500E74F50 /* ApiData.swift */; };
+		F44E358B30B5277000E74F50 /* ApiManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = F44E358A30B5277000E74F50 /* ApiManager.swift */; };
+		F44E358D30B529B100E74F50 /* LunchEndPoint.swift in Sources */ = {isa = PBXBuildFile; fileRef = F44E358C30B529B100E74F50 /* LunchEndPoint.swift */; };
+		F44E359030B52C3D00E74F50 /* ErrorHandling.swift in Sources */ = {isa = PBXBuildFile; fileRef = F44E358F30B52C3D00E74F50 /* ErrorHandling.swift */; };
+		F44E359230B5325100E74F50 /* CategoriesViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = F44E359130B5325100E74F50 /* CategoriesViewModel.swift */; };
+		F45A9FD830B9368100B3D827 /* HomeCollectionCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = F45A9FD730B9368100B3D827 /* HomeCollectionCell.swift */; };
+		F45A9FDB30B9387C00B3D827 /* imageCache.swift in Sources */ = {isa = PBXBuildFile; fileRef = F45A9FDA30B9387C00B3D827 /* imageCache.swift */; };
+		F475920330C50A220097C410 /* FavoriteFood+CoreDataClass.swift in Sources */ = {isa = PBXBuildFile; fileRef = F475920130C50A220097C410 /* FavoriteFood+CoreDataClass.swift */; };
+		F475920430C50A220097C410 /* FavoriteFood+CoreDataProperties.swift in Sources */ = {isa = PBXBuildFile; fileRef = F475920230C50A220097C410 /* FavoriteFood+CoreDataProperties.swift */; };
+		F485619A30C600A600F38E8A /* FoodDetailsViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = F485619930C600A500F38E8A /* FoodDetailsViewModel.swift */; };
+		F4B4D69430BFB94F00EF8D27 /* SelectEachCategory.swift in Sources */ = {isa = PBXBuildFile; fileRef = F4B4D69330BFB94F00EF8D27 /* SelectEachCategory.swift */; };
+		F4B4D69630BFBBA100EF8D27 /* SelectEachCategoryCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = F4B4D69530BFBBA100EF8D27 /* SelectEachCategoryCell.swift */; };
+		F4B4D69830BFC21200EF8D27 /* MealsViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = F4B4D69730BFC21200EF8D27 /* MealsViewModel.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -37,10 +52,12 @@
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
+		F43D330830C4363600D6D195 /* FavoriteFood.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FavoriteFood.swift; sourceTree = "<group>"; };
+		F43D331630C43F9700D6D195 /* FoodSelectedVC.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FoodSelectedVC.swift; sourceTree = "<group>"; };
 		F44E354F30B5272700E74F50 /* DinnerMeal.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = DinnerMeal.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		F44E355230B5272700E74F50 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
 		F44E355430B5272700E74F50 /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
-		F44E355630B5272700E74F50 /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
+		F44E355630B5272700E74F50 /* Home.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Home.swift; sourceTree = "<group>"; };
 		F44E355930B5272700E74F50 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
 		F44E355C30B5272700E74F50 /* DinnerMeal.xcdatamodel */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcdatamodel; path = DinnerMeal.xcdatamodel; sourceTree = "<group>"; };
 		F44E355E30B5272A00E74F50 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
@@ -51,6 +68,19 @@
 		F44E357230B5272C00E74F50 /* DinnerMealUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = DinnerMealUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		F44E357630B5272C00E74F50 /* DinnerMealUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DinnerMealUITests.swift; sourceTree = "<group>"; };
 		F44E357830B5272C00E74F50 /* DinnerMealUITestsLaunchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DinnerMealUITestsLaunchTests.swift; sourceTree = "<group>"; };
+		F44E358830B5276500E74F50 /* ApiData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ApiData.swift; sourceTree = "<group>"; };
+		F44E358A30B5277000E74F50 /* ApiManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ApiManager.swift; sourceTree = "<group>"; };
+		F44E358C30B529B100E74F50 /* LunchEndPoint.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LunchEndPoint.swift; sourceTree = "<group>"; };
+		F44E358F30B52C3D00E74F50 /* ErrorHandling.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ErrorHandling.swift; sourceTree = "<group>"; };
+		F44E359130B5325100E74F50 /* CategoriesViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CategoriesViewModel.swift; sourceTree = "<group>"; };
+		F45A9FD730B9368100B3D827 /* HomeCollectionCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeCollectionCell.swift; sourceTree = "<group>"; };
+		F45A9FDA30B9387C00B3D827 /* imageCache.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = imageCache.swift; sourceTree = "<group>"; };
+		F475920130C50A220097C410 /* FavoriteFood+CoreDataClass.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "FavoriteFood+CoreDataClass.swift"; sourceTree = "<group>"; };
+		F475920230C50A220097C410 /* FavoriteFood+CoreDataProperties.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "FavoriteFood+CoreDataProperties.swift"; sourceTree = "<group>"; };
+		F485619930C600A500F38E8A /* FoodDetailsViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FoodDetailsViewModel.swift; sourceTree = "<group>"; };
+		F4B4D69330BFB94F00EF8D27 /* SelectEachCategory.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SelectEachCategory.swift; sourceTree = "<group>"; };
+		F4B4D69530BFBBA100EF8D27 /* SelectEachCategoryCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SelectEachCategoryCell.swift; sourceTree = "<group>"; };
+		F4B4D69730BFC21200EF8D27 /* MealsViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MealsViewModel.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -78,6 +108,17 @@
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
+		F43D330730C4360500D6D195 /* CoreData */ = {
+			isa = PBXGroup;
+			children = (
+				F44E355B30B5272700E74F50 /* DinnerMeal.xcdatamodeld */,
+				F475920130C50A220097C410 /* FavoriteFood+CoreDataClass.swift */,
+				F475920230C50A220097C410 /* FavoriteFood+CoreDataProperties.swift */,
+				F43D330830C4363600D6D195 /* FavoriteFood.swift */,
+			);
+			path = CoreData;
+			sourceTree = "<group>";
+		};
 		F44E354630B5272700E74F50 = {
 			isa = PBXGroup;
 			children = (
@@ -103,12 +144,12 @@
 			children = (
 				F44E355230B5272700E74F50 /* AppDelegate.swift */,
 				F44E355430B5272700E74F50 /* SceneDelegate.swift */,
-				F44E355630B5272700E74F50 /* ViewController.swift */,
-				F44E355830B5272700E74F50 /* Main.storyboard */,
+				F44E358630B5274600E74F50 /* Model */,
+				F44E358530B5273F00E74F50 /* View */,
+				F44E358730B5274F00E74F50 /* ViewModel */,
 				F44E355E30B5272A00E74F50 /* Assets.xcassets */,
 				F44E356030B5272A00E74F50 /* LaunchScreen.storyboard */,
 				F44E356330B5272A00E74F50 /* Info.plist */,
-				F44E355B30B5272700E74F50 /* DinnerMeal.xcdatamodeld */,
 			);
 			path = DinnerMeal;
 			sourceTree = "<group>";
@@ -128,6 +169,66 @@
 				F44E357830B5272C00E74F50 /* DinnerMealUITestsLaunchTests.swift */,
 			);
 			path = DinnerMealUITests;
+			sourceTree = "<group>";
+		};
+		F44E358530B5273F00E74F50 /* View */ = {
+			isa = PBXGroup;
+			children = (
+				F44E355830B5272700E74F50 /* Main.storyboard */,
+				F44E355630B5272700E74F50 /* Home.swift */,
+				F4B4D69330BFB94F00EF8D27 /* SelectEachCategory.swift */,
+				F43D331630C43F9700D6D195 /* FoodSelectedVC.swift */,
+			);
+			path = View;
+			sourceTree = "<group>";
+		};
+		F44E358630B5274600E74F50 /* Model */ = {
+			isa = PBXGroup;
+			children = (
+				F44E358830B5276500E74F50 /* ApiData.swift */,
+				F44E358C30B529B100E74F50 /* LunchEndPoint.swift */,
+				F44E358A30B5277000E74F50 /* ApiManager.swift */,
+				F45A9FD930B9387100B3D827 /* NSCache */,
+				F45A9FD630B9366700B3D827 /* CollectionViewCells */,
+				F44E358E30B52C2600E74F50 /* ErrorHandling */,
+				F43D330730C4360500D6D195 /* CoreData */,
+			);
+			path = Model;
+			sourceTree = "<group>";
+		};
+		F44E358730B5274F00E74F50 /* ViewModel */ = {
+			isa = PBXGroup;
+			children = (
+				F44E359130B5325100E74F50 /* CategoriesViewModel.swift */,
+				F4B4D69730BFC21200EF8D27 /* MealsViewModel.swift */,
+				F485619930C600A500F38E8A /* FoodDetailsViewModel.swift */,
+			);
+			path = ViewModel;
+			sourceTree = "<group>";
+		};
+		F44E358E30B52C2600E74F50 /* ErrorHandling */ = {
+			isa = PBXGroup;
+			children = (
+				F44E358F30B52C3D00E74F50 /* ErrorHandling.swift */,
+			);
+			path = ErrorHandling;
+			sourceTree = "<group>";
+		};
+		F45A9FD630B9366700B3D827 /* CollectionViewCells */ = {
+			isa = PBXGroup;
+			children = (
+				F45A9FD730B9368100B3D827 /* HomeCollectionCell.swift */,
+				F4B4D69530BFBBA100EF8D27 /* SelectEachCategoryCell.swift */,
+			);
+			path = CollectionViewCells;
+			sourceTree = "<group>";
+		};
+		F45A9FD930B9387100B3D827 /* NSCache */ = {
+			isa = PBXGroup;
+			children = (
+				F45A9FDA30B9387C00B3D827 /* imageCache.swift */,
+			);
+			path = NSCache;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -261,10 +362,25 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				F44E355730B5272700E74F50 /* ViewController.swift in Sources */,
+				F45A9FD830B9368100B3D827 /* HomeCollectionCell.swift in Sources */,
+				F43D331730C43F9700D6D195 /* FoodSelectedVC.swift in Sources */,
+				F44E358D30B529B100E74F50 /* LunchEndPoint.swift in Sources */,
+				F4B4D69630BFBBA100EF8D27 /* SelectEachCategoryCell.swift in Sources */,
+				F44E355730B5272700E74F50 /* Home.swift in Sources */,
+				F43D330930C4363600D6D195 /* FavoriteFood.swift in Sources */,
+				F44E358930B5276500E74F50 /* ApiData.swift in Sources */,
 				F44E355330B5272700E74F50 /* AppDelegate.swift in Sources */,
 				F44E355D30B5272700E74F50 /* DinnerMeal.xcdatamodeld in Sources */,
+				F44E359030B52C3D00E74F50 /* ErrorHandling.swift in Sources */,
+				F45A9FDB30B9387C00B3D827 /* imageCache.swift in Sources */,
+				F475920430C50A220097C410 /* FavoriteFood+CoreDataProperties.swift in Sources */,
+				F44E358B30B5277000E74F50 /* ApiManager.swift in Sources */,
+				F44E359230B5325100E74F50 /* CategoriesViewModel.swift in Sources */,
+				F4B4D69430BFB94F00EF8D27 /* SelectEachCategory.swift in Sources */,
 				F44E355530B5272700E74F50 /* SceneDelegate.swift in Sources */,
+				F475920330C50A220097C410 /* FavoriteFood+CoreDataClass.swift in Sources */,
+				F485619A30C600A600F38E8A /* FoodDetailsViewModel.swift in Sources */,
+				F4B4D69830BFC21200EF8D27 /* MealsViewModel.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
